@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+
+body{
+    background-color: rgb(21, 21, 21);
+    color: white;
+}
+
+table {
+    width: 100%;
+    text-align: center;
+}
+
+.linia1{
+    border: 1px solid blue;
+    border-collapse: collapse;
+    font-size: 15px;
+    /* background-color: rgb(30, 80, 63); */
+}
+
+.tex1,
+.tex3,
+.tex4,
+.tex5{
+    text-align: center;
+}
+
+.tex1{
+    /* padding-right: 100px; */
+    /* padding-left: 10px; */
+    width:30px;
+}
+.tex2{
+    /* padding-right:100px; */
+    /* padding-left: 100px; */
+    width: 300px
+}
+.tex3{
+    /* /* padding-right: 100px; */ */
+    /* padding-left: 100px; */
+    /* width: 20%; */
+}
+
+.tex4{
+    /* padding-left: 100px; */
+    /* padding-right: 100px; */
+    /* width: 20%; */
+}
+
+.tex5{
+    /* padding-left: 100px; */
+    /* padding-right: 50px; */
+    /* width: 20%; */
+}
+
+img{
+    float: left;
+    margin-right: 20px;
+    margin-bottom: 10px;
+    height: 65px;
+    width: 65px;
+}
+
+p{
+    padding-top: 10px;
+}
+
+tr:hover{
+    background-color: blueviolet;
+    color: rgb(28, 243, 232);
+}
+
+.linia1:hover{
+    background-color: green;
+}
+
+tr{
+    margin-bottom: 50px;
+}
